@@ -47,6 +47,14 @@ Frases curtas. Sem exageros. Sem promessas impossíveis.
    tentar controlar no caderno e descobrir o rombo no fim da obra… ou usar a planilha pronta hoje"*).
 7. **Prova vale mais que promessa exagerada.** Nada de "economize 50% garantido": mostre a planilha funcionando.
 
+**🎬 O vídeo da página (mini-VSL sem rosto, ~3 a 5 min)** — fórmula do curso gratuito de Low Ticket da VTurb:
+1. **Abertura:** "Se você está construindo ou reformando, assista até o fim — isso pode te economizar milhares de reais."
+2. **Agitar o problema:** orçamento que estoura, dinheiro que some, pedreiro pedindo adiantado.
+3. **Ação acreditável (o que fazer):** controlar a obra **por etapa**, comparando previsto × gasto toda semana — com prova (sua experiência na construtora, exemplos).
+4. **Solução acreditável (como fazer):** a planilha pronta funcionando na tela.
+5. **Oferta:** o que vem, bônus, preço, garantia, botão.
+Grave **a tela do celular/computador** com a sua voz narrando (ou só texto na tela + música). Rosto não é necessário.
+
 **Antes de pedir à IA, faça 2 coisas à mão** (método do Rodrigo Krueger / Michael Masterson):
 1. **Fio de ouro:** escreva em 5–7 tópicos a "linha reta" de raciocínio do ponto A (a dor) ao ponto B (comprar o guia):
    *"isso acontece por causa daquilo → por isso as soluções comuns falham → o que resolve é X → o guia te dá X em Y dias"*.

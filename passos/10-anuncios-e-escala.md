@@ -201,6 +201,11 @@ Iniciam checkout, não compram               → CHECKOUT/Pix: recupere pelo Wha
 > mesmo vídeo trocando a cor são **1 conceito**. Com orçamento pequeno, **2 conceitos novos por semana** é o ritmo
 > certo. Quando um anúncio cansar (custo subindo, frequência alta), crie um **ângulo novo**, não uma variação.
 >
+**💸 Teste barato, decisão rápida (operadores de low ticket, VTurb):** produto barato valida em **2 a 3 dias** — cerca
+de **R$ 10 por criativo** já dá sinal. E o **hook rate ideal fica entre 50% e 65%**: acima disso, o gancho costuma ser
+chamativo demais e traz clique de quem não compra (#114). Imagens estáticas também voltaram a funcionar — vale testar
+1 ou 2 entre os vídeos.
+
 **🔝 Otimize de cima para baixo (Tiago Filemon):** comece sempre pelo **topo do funil** — o anúncio e a **abertura da
 página** (título + primeiros segundos do vídeo). Mesmo texto, só trocando a abertura: uma versão dá prejuízo e outra
 dá lucro. Por isso, a cada semana teste **2 a 3 aberturas/títulos novos** antes de mexer no meio ou no fim da página.

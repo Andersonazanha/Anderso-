@@ -91,11 +91,22 @@ pede 6–10 criativos (antes 4–6), também na trilha e no cronograma.
 sem rosto); oferta com fascinações e "dois caminhos"; testar 3 leads; otimizar do topo; acerto ~1 em 3. Para a planilha
 de obra: entregar etapas/materiais preenchidos, cronograma de pagamento do pedreiro e modelo de recibo (pronto para usar).
 
+**Biblioteca VTurb (181 transcrições, ~500 h, enviadas em 29/11):** notas completas em `conhecimento/BIBLIOTECA-VTURB.md`
+(o que usar e o que NÃO usar). Destaques para o projeto: funil low ticket BR 2026 = anúncio → quiz → mini-VSL ~5 min →
+checkout; fórmula mini-VSL (lead → agitar → ação acreditável → solução acreditável → oferta); validar em 2–3 dias com
+~R$ 10/criativo; "nome chiclete" com teste FHC (Fácil, Hype, Curioso); hook rate ideal 50–65%; recuperação de vendas por
+e-mail pode render muito. Arquivos brutos NÃO estão no repositório (repositório público); o aluno guarda o zip.
+
 **Instagram 2026 (Mosseri):** sinais principais = tempo de exibição, curtidas por alcance, **envios por alcance** (pesa mais para não seguidores).
 
 **Brasil / legal:** CDC art. 49 (7 dias de arrependimento); Decreto 7.962/2013 (identificação do vendedor na página); LGPD (consentimento para marketing no WhatsApp/e-mail); MEI nem sempre cobre infoproduto — orientar contador quando houver faturamento recorrente.
 
 ## 6. Limites do ambiente (para o tutor)
+- ⚠️ **O repositório Andersonazanha/Anderso- está PÚBLICO (verificado em 29/11/2026).** Esta memória (perfil do aluno)
+  fica visível para qualquer pessoa. Recomendado ao aluno torná-lo privado. Enquanto for público: não guardar dados
+  pessoais sensíveis nem material de terceiros (transcrições) aqui.
+- **Regra do aluno (29/11):** tudo que ele enviar é para o tutor **aprender**; o tutor decide o que é útil para o projeto
+  e registra o resto como conhecimento, sem obrigar o aluno a aplicar.
 - **Busca na web funciona**; abrir páginas diretamente **não** (Spotify, Apple Podcasts, jonloomer.com, gui.marketing, jxnl.co bloqueados pela rede). Não dá para assistir vídeos nem ouvir podcasts — aprender pelas descrições oficiais e resumos.
 - O conector do Google Drive aqui **não lê arquivos** do aluno.
 - **YouTube:** criado o ambiente "Anderso- (tutoria)" liberando youtube.com (27/11/2026). A conexão passa, mas o
@@ -128,3 +139,4 @@ de obra: entregar etapas/materiais preenchidos, cronograma de pagamento do pedre
 - **27/11/2026:** aluno respondeu a ficha (financeiro de construtora; quer tema procrastinação/prosperidade). Tutor pesquisou e recomendou planilha de controle financeiro de obra/reforma; procrastinação como plano C.
 - **27/11/2026:** aluno contou que montou a organização de custos na construtora; com receio, mas topou a ideia da planilha de obra. Tutor trouxe evidências de demanda e passou o Dia 3 (validação).
 - **27/11/2026:** aluno enviou transcrição do podcast com Tiago Filemon (VSL) → incorporada nos passos 2, 5, 8 e 10. Aguardando prints da tarefa 2.3.
+- **29/11/2026:** aluno enviou 181 transcrições do canal VTurb → estudadas (resumos + leitura aprofundada dos episódios de low ticket, funil, criativos, tráfego e recuperação); notas em conhecimento/BIBLIOTECA-VTURB.md; aplicado: nome chiclete FHC (Passo 5), mini-VSL sem rosto (Passo 8), teste barato e hook rate 50–65% (Passo 10). Repositório público detectado → avisar o aluno. Aluno ainda não enviou os prints da tarefa 2.3.

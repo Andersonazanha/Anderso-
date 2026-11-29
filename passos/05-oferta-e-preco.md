@@ -47,7 +47,12 @@ Crie 10 nomes para um e-book. Público: [público]. Promessa: [promessa]. Palavr
 Use fórmulas como: "[Resultado] em [tempo]", "Guia/Método [nome] para [público]", "O Fim do/da [dor]".
 Nomes curtos, fáceis de falar, que despertem curiosidade. Nada de promessas impossíveis.
 ```
-Escolha o que você falaria com orgulho. Ex.: *"Marmita em 2 Horas — o guia da semana resolvida"*.
+Escolha o que você falaria com orgulho.
+
+> 🧠 **"Nome chiclete" (operadores de low ticket, Segredos da Escala #159):** o nome curioso do produto pode decidir a
+> venda — tem oferta que escalou **só trocando o nome**. Use o teste **FHC**: **F**ácil de falar e indicar, ligado a algo
+> em **H**ype, **C**urioso. Crie 5 nomes candidatos para a planilha (ex.: *"Obra Sem Rombo"*, *"Termômetro da Obra"*,
+> *"Obra no Azul"*) e vamos testar os melhores nos anúncios. Ex.: *"Marmita em 2 Horas — o guia da semana resolvida"*.
 
 ## ✅ Tarefa 5.4 — Defina o conteúdo principal (capítulos)
 Pense **do resultado para trás**: quais 5 a 8 etapas a pessoa precisa percorrer?

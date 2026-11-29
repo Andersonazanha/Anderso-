@@ -64,6 +64,7 @@ será sobre isso, e a mentoria/consultoria vira seu upsell já no mês 2.
 ### Apoio
 - 📅 [Cronograma de 30 dias (comece por aqui)](CRONOGRAMA-30-DIAS.md)
 - 🧠 [Base de conhecimento do tutor (você não precisa estudar)](ESTUDO-GRATUITO.md)
+- 📚 [Biblioteca VTurb: notas do tutor sobre 181 episódios](conhecimento/BIBLIOTECA-VTURB.md)
 - 📓 [Memória do tutor (registro da tutoria)](MEMORIA-DO-TUTOR.md)
 - 🕶️ [Modo "sem aparecer": ajustes do plano](MODO-SEM-APARECER.md)
 - 📋 [Modelos para preencher](modelos/) — avatar, oferta, página de vendas, roteiros, calendário, métricas
