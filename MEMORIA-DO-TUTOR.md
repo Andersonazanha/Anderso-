@@ -150,3 +150,8 @@ e-mail pode render muito. Arquivos brutos NÃO estão no repositório (repositó
   grátis (Lar Pontual, Toexceed) e no Mercado Livre (sem dados de vendidos). **Veredito: sinal amarelo-esverdeado.**
   Decisão: seguir com o tema e validar rápido com anúncio barato, testando 2 públicos: (A) quem constrói/reforma a
   própria casa; (B) pequeno empreiteiro/mestre de obras ("saiba seu lucro por obra"), que não paga um ERP.
+- **30/11/2026 — Tarefa 2.6 feita pelo tutor** (pesquisa de frases do público em Reclame Aqui, reportagens, fóruns):
+  ver `pesquisa/PUBLICO-OBRA.md`. Dores em ordem: (1) medo de ser passado para trás pelo pedreiro / pagar adiantado,
+  (2) dinheiro acabar no meio da obra, (3) orçamento estourar por custos esquecidos, (4) não saber quanto já gastou.
+  Oferta ajustada: planilha (previsto × gasto + alerta de dinheiro acabando) + bônus plano de pagamento por etapa com
+  modelo de combinado/recibo (o público pediu modelo de contrato) + checklist de custos esquecidos.
