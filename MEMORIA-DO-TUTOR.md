@@ -160,3 +160,10 @@ e-mail pode render muito. Arquivos brutos NÃO estão no repositório (repositó
   (2) dinheiro acabar no meio da obra, (3) orçamento estourar por custos esquecidos, (4) não saber quanto já gastou.
   Oferta ajustada: planilha (previsto × gasto + alerta de dinheiro acabando) + bônus plano de pagamento por etapa com
   modelo de combinado/recibo (o público pediu modelo de contrato) + checklist de custos esquecidos.
+- **30/11/2026 — Aluno trouxe ideia nova:** produto de **renda extra com IA** (usar IA para conseguir clientes no
+  comércio do bairro), ligada ao Instagram de prosperidade. Parecer do tutor: a dor existe, mas como **infoproduto agora**
+  é arriscado — a Hotmart tem dezenas de "renda extra com IA" (mercado saturado), o comprador é o mais desconfiado,
+  anúncio de promessa de ganho é mais vigiado pela Meta, e ele ainda **não tem prova própria** (e não quer aparecer).
+  Caminho honesto: **fazer antes de ensinar** — prestar o serviço para 2–3 comércios (referência: social media de bairro
+  ~R$ 800–1.500/mês; começar mais barato) e, com casos reais, virar produto no Mês 2–3. Recomendação: manter o produto de
+  obra como projeto dos 30 dias. Aguardando a decisão do aluno (A = obra / B = serviço local com IA primeiro).
