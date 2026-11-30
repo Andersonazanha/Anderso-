@@ -167,3 +167,9 @@ e-mail pode render muito. Arquivos brutos NÃO estão no repositório (repositó
   Caminho honesto: **fazer antes de ensinar** — prestar o serviço para 2–3 comércios (referência: social media de bairro
   ~R$ 800–1.500/mês; começar mais barato) e, com casos reais, virar produto no Mês 2–3. Recomendação: manter o produto de
   obra como projeto dos 30 dias. Aguardando a decisão do aluno (A = obra / B = serviço local com IA primeiro).
+- **30/11/2026 — Aluno pediu a opinião do tutor ("o que é melhor, que vai vender").** Resposta: ninguém garante venda;
+  renda extra e emagrecimento são os maiores mercados, mas os piores para iniciante sem rosto e sem prova (saturados,
+  mais restritos pela Meta — emagrecimento: proibido antes/depois e promessa de saúde). A planilha de obra **já está no
+  mercado do dinheiro** (nicho dentro do nicho: "não perder dinheiro na obra"). **Decisão do tutor: seguir com a obra** e
+  criar a "certeza" testando rápido. Regra de corte combinada: se depois de ~R$ 150–200 em anúncio não houver nenhum
+  checkout iniciado, revisar oferta/ângulo; se ainda não vender, trocar de público (B: empreiteiro) ou de produto.
