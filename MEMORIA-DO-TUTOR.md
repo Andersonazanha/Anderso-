@@ -111,6 +111,11 @@ e-mail pode render muito. Arquivos brutos NÃO estão no repositório (repositó
 - O conector do Google Drive aqui **não lê arquivos** do aluno.
 - **YouTube:** criado o ambiente "Anderso- (tutoria)" liberando youtube.com (27/11/2026). A conexão passa, mas o
   YouTube bloqueia o servidor com "Sign in to confirm you're not a bot" — **não dá para ler legendas pelo link**.
+- **30/11/2026 — conectores novos:** o plugin **TubeAlfred** (YouTube: legendas, comentários) apareceu, mas a rede da
+  sessão bloqueia `mcp.tubealfred.com`/`api.tubealfred.com` e ele exige chave própria (grátis: 50 créditos/14 dias;
+  legenda = 1 crédito, página de comentários ≥ 20). O aluno **preferiu não fornecer a chave** — não pedir de novo; só se
+  ele mesmo trouxer. O **Windsor.ai** está conectado com 2 contas de anúncio da Meta ("Anderson Azanha" e "conta 01 VS")
+  → usar no Passo 10 para ler métricas dos anúncios (CPM, CTR, hook rate) sem o aluno precisar copiar números.
   Não tentar contornar. Caminho que funciona: o aluno copia a **transcrição** do vídeo e cola na conversa.
 
 ## 7. Agenda de aprofundamento do tutor (pesquisar ANTES de chegar na etapa)
