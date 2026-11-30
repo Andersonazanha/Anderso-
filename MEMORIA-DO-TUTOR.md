@@ -140,3 +140,13 @@ e-mail pode render muito. Arquivos brutos NÃO estão no repositório (repositó
 - **27/11/2026:** aluno contou que montou a organização de custos na construtora; com receio, mas topou a ideia da planilha de obra. Tutor trouxe evidências de demanda e passou o Dia 3 (validação).
 - **27/11/2026:** aluno enviou transcrição do podcast com Tiago Filemon (VSL) → incorporada nos passos 2, 5, 8 e 10. Aguardando prints da tarefa 2.3.
 - **29/11/2026:** aluno enviou 181 transcrições do canal VTurb → estudadas (resumos + leitura aprofundada dos episódios de low ticket, funil, criativos, tráfego e recuperação); notas em conhecimento/BIBLIOTECA-VTURB.md; aplicado: nome chiclete FHC (Passo 5), mini-VSL sem rosto (Passo 8), teste barato e hook rate 50–65% (Passo 10). Repositório público detectado → avisar o aluno. Aluno ainda não enviou os prints da tarefa 2.3.
+- **30/11/2026 — Pesquisa de concorrentes (tarefa 2.3, feita pelo tutor com a ferramenta AdWhispr, Brasil):**
+  anunciantes ativos no tema são **softwares B2B para construtoras**: **Obra Prima** (32 anúncios ativos, vários no ar
+  há **~350–398 dias**), **Mais Controle** (81 ativos, 111–140 dias), **SIENGE** (15). Ganchos que rodam há mais de um ano:
+  *"Você sabe quanto sua obra já gastou até agora?"*, *"o dinheiro some no caminho"*, *"um orçamento mal feito pode custar
+  caro"*, *"você está perdendo dinheiro sem perceber"* → a dor do controle de custos de obra é validada e paga anúncio.
+  **Nenhum anunciante low ticket para pessoa física** encontrado na Meta (oportunidade ou mercado inexplorado). Produtos
+  na Hotmart: "Obra Pronta – quantitativos e orçamento automático", "controle total do seu dinheiro nas obras"; planilhas
+  grátis (Lar Pontual, Toexceed) e no Mercado Livre (sem dados de vendidos). **Veredito: sinal amarelo-esverdeado.**
+  Decisão: seguir com o tema e validar rápido com anúncio barato, testando 2 públicos: (A) quem constrói/reforma a
+  própria casa; (B) pequeno empreiteiro/mestre de obras ("saiba seu lucro por obra"), que não paga um ERP.
