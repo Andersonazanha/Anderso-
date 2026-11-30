@@ -173,3 +173,9 @@ e-mail pode render muito. Arquivos brutos NÃO estão no repositório (repositó
   mercado do dinheiro** (nicho dentro do nicho: "não perder dinheiro na obra"). **Decisão do tutor: seguir com a obra** e
   criar a "certeza" testando rápido. Regra de corte combinada: se depois de ~R$ 150–200 em anúncio não houver nenhum
   checkout iniciado, revisar oferta/ângulo; se ainda não vender, trocar de público (B: empreiteiro) ou de produto.
+- **30/11/2026 — Tarefa 2.5 feita pelo aluno (Google Trends, "planilha de obra", Brasil, último ano):** busca constante o
+  ano todo (índice entre ~40 e 100, nunca zera), **-20% vs. ano anterior**, queda forte no fim de ano (dez/jan ~30) e
+  volta logo em meados de janeiro (~72); picos no meio do ano. Leitura: demanda estável e **sazonal** — anúncios
+  devem entrar em meados de janeiro, quando o interesse volta a subir; dezembro serve para montar tudo. (Busca no Google é
+  só um sinal; na Meta o anúncio vende pela dor.) Marcadas no banco: 2.5, 2.6, 2.7 (dia 4).
+  Próximo: tutor propôs a frase de promessa/posicionamento (2.8–2.10) para o aluno aprovar e colar no Docs "Quem sou eu".
