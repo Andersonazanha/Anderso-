@@ -188,3 +188,7 @@ e-mail pode render muito. Arquivos brutos NÃO estão no repositório (repositó
   planilha de custos) — observar preço e página no Passo 5.
   **Dia 5 — nomes de marca propostos** (nenhum uso encontrado na web em 04/12): **Obra no Azul** (recomendado: termo de
   finanças, positivo, chiclete), Obra Sem Susto, Obra no Bolso. Evitar nomes parecidos com "Obra Prima" (concorrente).
+- **04/12/2026 — Aluno questionou por que os Dias 3 e 4 foram fechados sem ele fazer tudo.** Correção de protocolo:
+  **nunca marcar no banco uma tarefa que o aluno não fez sem avisar antes e explicar quem fez.** No Passo 2, o aluno fez
+  2.5 e 2.10; o tutor fez as pesquisas (2.3, 2.4, 2.6) e as decisões saíram das conversas (2.1, 2.2, 2.7, 2.8, 2.9).
+  Ofereci desmarcar as que ele quiser fazer pessoalmente. 1.8 (Página do Facebook) segue pendente, junto com o Dia 5.
