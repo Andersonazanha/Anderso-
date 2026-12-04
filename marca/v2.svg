@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <defs>
+    <linearGradient id="v2bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050A1A"/><stop offset="1" stop-color="#0A1F4D"/></linearGradient>
+    <linearGradient id="v2neon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00F0FF"/><stop offset="0.5" stop-color="#2F6BFF"/><stop offset="1" stop-color="#8A5CFF"/></linearGradient>
+    <filter id="v2glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#v2bg)"/>
+  <!-- hexágono -->
+  <polygon points="540,170 845,345 845,695 540,870 235,695 235,345" fill="none" stroke="url(#v2neon)" stroke-width="16" filter="url(#v2glow)"/>
+  <polygon points="540,215 806,368 806,672 540,825 274,672 274,368" fill="#0A1A3F" opacity="0.6"/>
+  <!-- monograma OA geométrico -->
+  <g filter="url(#v2glow)" fill="none" stroke="url(#v2neon)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="440" cy="520" r="105"/>
+    <path d="M570 625 L655 415 L740 625"/>
+    <path d="M605 545 H705"/>
+  </g>
+  <text x="540" y="960" text-anchor="middle" font-family="Inter Display, Inter" font-weight="600" font-size="58" letter-spacing="16" fill="#BFEFFF">OBRA NO AZUL</text>
+</svg>

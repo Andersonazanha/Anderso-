@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <defs>
+    <linearGradient id="v3bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00C6FF"/><stop offset="0.55" stop-color="#1F4DFF"/><stop offset="1" stop-color="#6A2BFF"/></linearGradient>
+    <radialGradient id="v3shine" cx="0.3" cy="0.2" r="0.6"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+    <filter id="v3soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#v3bg)"/>
+  <rect width="1080" height="1080" fill="url(#v3shine)"/>
+  <!-- casa minimalista com seta para cima saindo do telhado -->
+  <g filter="url(#v3soft)" fill="none" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M330 520 L540 340 L660 443"/>
+    <path d="M390 470 V720 H690 V520"/>
+    <path d="M610 330 H760 V480"/>
+    <path d="M760 330 L560 530"/>
+  </g>
+  <text x="540" y="860" text-anchor="middle" font-family="Inter Display, Inter" font-weight="700" font-size="76" letter-spacing="10" fill="#FFFFFF">OBRA NO AZUL</text>
+</svg>

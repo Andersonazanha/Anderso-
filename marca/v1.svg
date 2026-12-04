@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <defs>
+    <radialGradient id="v1bg" cx="0.5" cy="0.42" r="0.7"><stop offset="0" stop-color="#0B2350"/><stop offset="1" stop-color="#030814"/></radialGradient>
+    <linearGradient id="v1neon" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#00E5FF"/><stop offset="1" stop-color="#3D7BFF"/></linearGradient>
+    <filter id="v1glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="v1grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#1B3A73" stroke-width="2" opacity="0.45"/></pattern>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#v1bg)"/>
+  <rect width="1080" height="1080" fill="url(#v1grid)" opacity="0.6"/>
+  <g filter="url(#v1glow)" fill="none" stroke="url(#v1neon)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M310 530 L540 320 L770 530"/>
+    <path d="M370 480 V730 H710 V480"/>
+    <!-- gráfico subindo dentro da casa -->
+    <path d="M420 670 L500 600 L560 640 L655 540"/>
+    <circle cx="655" cy="540" r="10" fill="#00E5FF"/>
+  </g>
+  <text x="540" y="858" text-anchor="middle" font-family="Inter Display, Inter" font-weight="300" font-size="70" letter-spacing="14" fill="#CFF6FF">OBRA NO AZUL</text>
+</svg>
