@@ -179,3 +179,12 @@ e-mail pode render muito. Arquivos brutos NÃO estão no repositório (repositó
   devem entrar em meados de janeiro, quando o interesse volta a subir; dezembro serve para montar tudo. (Busca no Google é
   só um sinal; na Meta o anúncio vende pela dor.) Marcadas no banco: 2.5, 2.6, 2.7 (dia 4).
   Próximo: tutor propôs a frase de promessa/posicionamento (2.8–2.10) para o aluno aprovar e colar no Docs "Quem sou eu".
+- **04/12/2026 — Dia 4 concluído (2.10 feito pelo aluno).** Posicionamento aprovado e colado no Docs "Quem sou eu":
+  nicho = controle de dinheiro na obra/reforma; público = quem constrói/reforma a própria casa sem ser da área (teste 2:
+  pequeno empreiteiro); promessa = "descobre em 1 hora se o dinheiro chega até o fim da obra, sem pagar o pedreiro
+  adiantado e sem entender de engenharia"; autoridade = "método de quem trabalha no financeiro de uma construtora".
+  Passo 2 inteiro marcado no banco (2.1–2.10; 2.1/2.2/2.4/2.9 cobertos pelo tutor nas pesquisas). Dia atual: 5.
+  Concorrente novo achado: **"BoraFazer Obra"** (Hotmart, curso de 18 aulas para leigo que constrói/reforma, com
+  planilha de custos) — observar preço e página no Passo 5.
+  **Dia 5 — nomes de marca propostos** (nenhum uso encontrado na web em 04/12): **Obra no Azul** (recomendado: termo de
+  finanças, positivo, chiclete), Obra Sem Susto, Obra no Bolso. Evitar nomes parecidos com "Obra Prima" (concorrente).
