@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E6BF0"/>
+      <stop offset="1" stop-color="#0B3FA8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+  <!-- casa -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="44" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 520 L540 300 L780 520"/>
+    <path d="M360 470 L360 720 L720 720 L720 470"/>
+  </g>
+  <!-- check verde-claro dentro da casa -->
+  <path d="M445 585 L515 655 L640 520" fill="none" stroke="#7CF2B0" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="540" y="845" text-anchor="middle" font-family="Inter Display, Inter, DejaVu Sans" font-weight="800" font-size="92" letter-spacing="2" fill="#FFFFFF">OBRA NO AZUL</text>
+</svg>
