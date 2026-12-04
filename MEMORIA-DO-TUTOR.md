@@ -195,3 +195,7 @@ e-mail pode render muito. Arquivos brutos NÃO estão no repositório (repositó
 - **04/12/2026 — Aluno delegou: "você é quem manda".** Marca decidida pelo tutor: **Obra no Azul** (@obranoazul;
   reservas: @obra.noazul → @obranoazul.oficial). Nome no perfil: "Obra no Azul | Controle de Obra". Aluno está criando a
   conta nova do Instagram com o e-mail novo do Dia 1. Quando ele delegar, decidir e seguir, sem reabrir opções.
+- **04/12/2026 — Instagram da marca:** aluno reaproveitou a conta nova de prosperidade → **@obranoazul.oficial**
+  (nome "Obra no Azul | Controle de Obra"). Logo: achou a 1ª (casa azul simples) feia; fiz 3 futuristas em `marca/`
+  (opção 1 neon + gráfico recomendada). Não consigo ver o perfil: Supermetrics com teste expirado e Instagram bloqueado
+  na rede → pedir print. Próximo: bio, conta profissional (3.2), Página do Facebook (1.8/3.4).
