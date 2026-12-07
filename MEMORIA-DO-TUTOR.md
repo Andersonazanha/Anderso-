@@ -213,3 +213,9 @@ e-mail pode render muito. Arquivos brutos NÃO estão no repositório (repositó
   rede, montado a partir da ideia): 10 agentes em `.claude/agents/` adaptados à Obra no Azul, regras no CLAUDE.md
   ("Modo orquestrador"), guia para o aluno em `ORQUESTRADOR.md`. Tutor = Arquiteto; memória = Super Cérebro.
   Os agentes carregam na próxima sessão (ou ao reabrir). Primeiro uso sugerido: Passo 5 (oferta) ou criativos do Passo 10.
+- **07/12/2026 — Central dos Agentes criada** (https://claude.ai/artifact/T1Afa1G9heM1nRTXuBfJhw, `painel/agentes.html`,
+  db coleção `conhecimento`). Aluno mostrou print do VSL (14 agentes) e pediu "colunas" para alimentar cada agente com
+  conhecimento, com o **Oráculo acima de todos** (vê e guarda tudo). Feito: tutor = Oráculo; 13 especialistas em
+  `.claude/agents/` iguais aos do vídeo (espião, copy oferta/conteúdo/conversa, branding, designer artes/páginas, editor,
+  social media, tráfego, dev, mestre de skills, revisor); 35 conhecimentos iniciais carregados (autor "Oráculo").
+  Níveis: Iniciante → Treinado (3) → Profissional (10). Antes de acionar um agente, ler a memória dele na Central.
