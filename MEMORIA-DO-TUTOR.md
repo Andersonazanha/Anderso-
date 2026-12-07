@@ -206,3 +206,6 @@ e-mail pode render muito. Arquivos brutos NÃO estão no repositório (repositó
   tutoria e misturaria dois produtos (preços, plataformas). Perguntei qual projeto é a prioridade (regra Krueger: um funil
   até ficar verde antes do próximo). Se ele quiser, instalar versão adaptada (agentes genéricos em `.claude/agents/`, sem
   dados pessoais — repo é PÚBLICO).
+- **07/12/2026 — Decisão do aluno:** "seguir o que já estávamos fazendo, esquece esse arquivo" → foco único na
+  **Obra no Azul**. Pacote de agentes descartado (não instalado). Não voltar ao assunto do outro e-book sem ele pedir.
+  Pendente agora: criar a Página do Facebook "Obra no Azul" e conectá-la ao Instagram (1.8 + 3.4).
