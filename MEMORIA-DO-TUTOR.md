@@ -209,3 +209,7 @@ e-mail pode render muito. Arquivos brutos NÃO estão no repositório (repositó
 - **07/12/2026 — Decisão do aluno:** "seguir o que já estávamos fazendo, esquece esse arquivo" → foco único na
   **Obra no Azul**. Pacote de agentes descartado (não instalado). Não voltar ao assunto do outro e-book sem ele pedir.
   Pendente agora: criar a Página do Facebook "Obra no Azul" e conectá-la ao Instagram (1.8 + 3.4).
+- **07/12/2026 — Orquestrador criado a pedido do aluno** (ideia do VSL do Agency Machine; página do VSL bloqueada na
+  rede, montado a partir da ideia): 10 agentes em `.claude/agents/` adaptados à Obra no Azul, regras no CLAUDE.md
+  ("Modo orquestrador"), guia para o aluno em `ORQUESTRADOR.md`. Tutor = Arquiteto; memória = Super Cérebro.
+  Os agentes carregam na próxima sessão (ou ao reabrir). Primeiro uso sugerido: Passo 5 (oferta) ou criativos do Passo 10.
