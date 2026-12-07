@@ -199,3 +199,10 @@ e-mail pode render muito. Arquivos brutos NÃO estão no repositório (repositó
   (nome "Obra no Azul | Controle de Obra"). Logo: achou a 1ª (casa azul simples) feia; fiz 3 futuristas em `marca/`
   (opção 1 neon + gráfico recomendada). Não consigo ver o perfil: Supermetrics com teste expirado e Instagram bloqueado
   na rede → pedir print. Próximo: bio, conta profissional (3.2), Página do Facebook (1.8/3.4).
+- **07/12/2026 — Aluno enviou um zip "agency-machine-versao-propria"** (só textos: CLAUDE.md de um "Arquiteto" + 15
+  agentes + MEMORIA, inspirado num VSL do Agency Machine). Avaliação: sem código, sem risco; mas foi escrito para **outro
+  projeto dele** — um e-book de produtividade/renda extra já à venda na Hotmart, com VSL, quiz, página e criativos prontos
+  e um teste de Meta Ads aguardando aprovação desde out/2026. **Não instalado como está:** sobrescreveria o CLAUDE.md da
+  tutoria e misturaria dois produtos (preços, plataformas). Perguntei qual projeto é a prioridade (regra Krueger: um funil
+  até ficar verde antes do próximo). Se ele quiser, instalar versão adaptada (agentes genéricos em `.claude/agents/`, sem
+  dados pessoais — repo é PÚBLICO).
