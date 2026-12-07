@@ -135,7 +135,8 @@ const AG=[
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const icon=id=>'<svg viewBox="0 0 24 24">'+IC[id]+'</svg>';
 const $=id=>document.getElementById(id);
-let items=[],sel='oraculo',db=null,state='loading',filter='';
+let items=[],sel='oraculo',db=null,state='loading',filter='',user=null,myId=null,names={};
+const who=i=>i.autor==='Oráculo'?'Oráculo':(i.autorId&&myId&&i.autorId!==myId)?(names[i.autorId]||'Parceiro'):'Você';
 const level=n=>n>=10?['Profissional',2]:n>=3?['Treinado',1]:['Iniciante',0];
 const count=id=>items.filter(i=>i.agente===id).length;
 const fmt=ms=>{try{return new Date(ms).toLocaleDateString('pt-BR',{day:'2-digit',month:'short',year:'numeric'})}catch(e){return ''}};
@@ -147,7 +148,7 @@ function rail(){
 function itemHTML(i,showAgent){
   const ag=AG.find(a=>a[0]===i.agente);const src=String(i.fonte||'');
   const fonte=src?(/^https:\/\//.test(src)?'<a href="'+esc(src)+'" target="_blank" rel="noopener">'+esc(src.replace(/^https:\/\/(www\.)?/,'').slice(0,60))+'</a>':'<span>'+esc(src)+'</span>'):'';
-  return '<div class="item"><p>'+esc(i.texto)+'</p><div class="meta">'+(showAgent?'<span class="tag">'+esc(ag?ag[1]:'Geral (todos)')+'</span>':'')+'<span class="tag'+(i.autor==='Você'?' me':'')+'">'+esc(i.autor||'Você')+'</span><span>'+esc(fmt(i.criadoEm))+'</span>'+fonte+(db?'<button class="del" data-del="'+esc(i.id)+'">Apagar</button>':'')+'</div></div>';
+  return '<div class="item"><p>'+esc(i.texto)+'</p><div class="meta">'+(showAgent?'<span class="tag">'+esc(ag?ag[1]:'Geral (todos)')+'</span>':'')+'<span class="tag'+(who(i)!=='Oráculo'?' me':'')+'">'+esc(who(i))+'</span><span>'+esc(fmt(i.criadoEm))+'</span>'+fonte+(db?'<button class="del" data-del="'+esc(i.id)+'">Apagar</button>':'')+'</div></div>';
 }
 function form(id,title,ph){
   return '<div class="card"><h2>'+title+'</h2><form id="f"><label for="t">O que este agente precisa saber</label><textarea id="t" required placeholder="'+esc(ph)+'"></textarea><label for="s">De onde veio (opcional)</label><input id="s" placeholder="Ex.: vídeo do Ladeira, link, livro"><button class="btn" id="b"'+(db?'':' disabled')+'>Salvar conhecimento</button><p class="msg" id="m">'+(db||state==='loading'?'':'Abra esta página no claude.ai para salvar.')+'</p></form></div>';
@@ -182,7 +183,7 @@ function render(){
 async function save(e){
   e.preventDefault();const t=$('t').value.trim(),s=$('s').value.trim(),b=$('b'),m=$('m');
   if(!t||!db)return;b.disabled=true;m.className='msg';m.textContent='Salvando…';
-  try{await db.collection('conhecimento').add({agente:sel,texto:t.slice(0,6000),fonte:s.slice(0,500),autor:'Você',criadoEm:Date.now()});
+  try{await db.collection('conhecimento').add(Object.assign({agente:sel,texto:t.slice(0,6000),fonte:s.slice(0,500),autor:'Pessoa',criadoEm:Date.now()},myId?{autorId:myId}:{}));
     if($('t')){$('t').value='';$('s').value=''}const m2=$('m');if(m2){m2.className='msg';m2.textContent='Guardado na memória.'}if($('b'))$('b').disabled=false}
   catch(err){const m3=$('m')||m;if($('b'))$('b').disabled=false;m3.className='msg err';m3.textContent=err&&err.code==='quota_exceeded'?'A memória está cheia. Apague conhecimentos antigos.':'Não foi possível salvar agora. Tente de novo.';b.disabled=false}
 }
@@ -197,11 +198,14 @@ document.addEventListener('click',async e=>{
 render();
 (async()=>{
   try{db=await window.claude?.use?.('db')}catch(e){db=null}
+  try{user=await window.claude?.use?.('user');myId=user?await user.id():null}catch(e){user=null}
   if(!db){state='off';render();return}
   const timer=setTimeout(()=>{if(state==='loading'){state='slow';render();$('main').insertAdjacentHTML('afterbegin','<p class="hint">A memória está demorando para responder.</p>')}},10000);
   db.collection('conhecimento').orderBy('criadoEm','desc').limit(1000).onSnapshot(snap=>{
     items=snap.docs.map(d=>Object.assign({id:d.id},d.data()));if(!snap.metadata.fromCache){clearTimeout(timer)}state='ok';
     const ta=$('t');const keep=ta?[ta.value,$('s').value]:null;render();if(keep&&keep[0]&&$('t')){$('t').value=keep[0];$('s').value=keep[1]}
+    const ids=[...new Set(items.map(i=>i.autorId).filter(x=>x&&x!==myId&&!(x in names)))];
+    if(user&&ids.length){user.profiles(ids).then(ps=>{ids.forEach(id=>{names[id]=(ps&&ps[id]&&ps[id].name)||'Parceiro'});const t2=$('t');const k2=t2?[t2.value,$('s').value]:null;render();if(k2&&k2[0]&&$('t')){$('t').value=k2[0];$('s').value=k2[1]}}).catch(()=>{})}
   },err=>{clearTimeout(timer);state='err';render();$('main').insertAdjacentHTML('afterbegin','<p class="hint">A memória não respondeu. Recarregue a página mais tarde.</p>')});
 })();
 }
